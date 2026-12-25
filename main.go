@@ -5,7 +5,7 @@ import (
 	"os"
 )
 
-func read_input_file() string {
+func Read_input_file() string {
 	args := os.Args[1:]
 	file_path := args[0]
 
@@ -18,5 +18,5 @@ func read_input_file() string {
 }
 
 func main() {
-	input_data := read_input_file()
+	input_data := Read_input_file()
 }
